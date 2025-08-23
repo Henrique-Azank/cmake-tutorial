@@ -1,0 +1,4 @@
+
+// Define the configured options and settings for the Tutorial project
+#define Tutorial_VERSION_MAJOR @Tutorial_VERSION_MAJOR@
+#define Tutorial_VERSION_MINOR @Tutorial_VERSION_MINOR@
